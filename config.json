@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "DataDog/install-datadog-ci-github-action",
+    "synced_tag": "v2.0.0",
+    "synced_commit": "2f075bf20ac15f70e45282dffb2e790ab9fc95fc",
+    "archived": false
+  }
+}
